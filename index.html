@@ -1459,7 +1459,7 @@
 </div>
 </div>
 </div>
-</header>
+<div class="hy-manual-author">2026.12. 교육혁신처 학사운영팀, 작성자 홍한솔</div><a aria-label="메뉴얼 다운로드" class="hy-btn" download="수업관리 및 수강신청 업무 메뉴얼.html" href="index.html" id="hy-download-manual" title="다운로드한 HTML 파일을 크롬 등 웹 브라우저로 열면 로컬 환경에서도 확인하실 수 있습니다.">메뉴얼 다운로드</a></header>
 <div class="hy-layout">
 <nav aria-label="업무 메뉴얼 메뉴" class="hy-nav">
 <div class="hy-nav-title">메뉴</div><div class="hy-nav-search"><label class="hy-sr-only" for="manual-search">메뉴 및 본문 검색</label><input aria-controls="manual-search-results" autocomplete="off" id="manual-search" placeholder="메뉴 및 본문 검색" type="search"/><div aria-live="polite" class="hy-nav-search-status" id="manual-search-status" role="status"></div><div hidden="" id="manual-search-results"></div></div>
@@ -4471,5 +4471,77 @@
  #hy-course-guide #guide-guide-schedule table.hy-enrollment-table th,
  #hy-course-guide #guide-guide-schedule table.hy-enrollment-table td { padding:7px 3px; font-size:11px; line-height:1.5; }
 }
-</style><style>#hy-course-guide #college-enrollment-schedule table.hy-enrollment-table { width:100%; min-width:0; max-width:100%; table-layout:fixed; } #hy-course-guide #college-enrollment-schedule table.hy-enrollment-table th, #hy-course-guide #college-enrollment-schedule table.hy-enrollment-table td { padding:10px 7px; font-size:13px; line-height:1.6; white-space:normal; overflow-wrap:anywhere; word-break:normal; } @media(max-width:600px) { #hy-course-guide #college-enrollment-schedule table.hy-enrollment-table th, #hy-course-guide #college-enrollment-schedule table.hy-enrollment-table td { padding:7px 3px; font-size:11px; } }</style><style id="hy-college-special-class-style">#hy-course-guide #college-special-class > h6.hy-flow-title { font-size:18px; color:var(--hy-blue-dark); margin:26px 0 18px; font-weight:700; }</style></body>
+</style><style>#hy-course-guide #college-enrollment-schedule table.hy-enrollment-table { width:100%; min-width:0; max-width:100%; table-layout:fixed; } #hy-course-guide #college-enrollment-schedule table.hy-enrollment-table th, #hy-course-guide #college-enrollment-schedule table.hy-enrollment-table td { padding:10px 7px; font-size:13px; line-height:1.6; white-space:normal; overflow-wrap:anywhere; word-break:normal; } @media(max-width:600px) { #hy-course-guide #college-enrollment-schedule table.hy-enrollment-table th, #hy-course-guide #college-enrollment-schedule table.hy-enrollment-table td { padding:7px 3px; font-size:11px; } }</style><style id="hy-college-special-class-style">#hy-course-guide #college-special-class > h6.hy-flow-title { font-size:18px; color:var(--hy-blue-dark); margin:26px 0 18px; font-weight:700; }</style><style id="hy-manual-author-style">
+#hy-course-guide > .hy-hero { position:relative; }
+#hy-course-guide .hy-manual-author { position:absolute; right:22px; bottom:16px; color:#fff; font-size:12px; line-height:1.5; font-weight:400; text-align:right; }
+#hy-course-guide > .hy-hero .hy-hero-content-panel { padding-bottom:48px; }
+@media(max-width:600px) { #hy-course-guide .hy-manual-author { right:16px; bottom:12px; font-size:11px; max-width:calc(100% - 32px); } }
+</style><style id="hy-nav-viewport-scroll">
+#hy-course-guide .hy-nav { min-height:0; max-height:var(--hy-nav-available-height, calc(100dvh - 36px)); overflow-y:auto; overflow-x:hidden; overscroll-behavior:contain; scrollbar-gutter:stable; }
+#hy-course-guide .hy-nav::-webkit-scrollbar { width:8px; }
+#hy-course-guide .hy-nav::-webkit-scrollbar-thumb { border:2px solid #fff; border-radius:8px; background:#a9bbd1; }
+</style><script id="hy-nav-height-controller">
+(function () {
+ var nav=document.querySelector('#hy-course-guide .hy-nav');
+ if(!nav) return;
+ var pending=false;
+ function fit(){
+  pending=false;
+  var height=window.visualViewport ? window.visualViewport.height : window.innerHeight;
+  var top=Math.max(0,nav.getBoundingClientRect().top);
+  nav.style.setProperty('--hy-nav-available-height',Math.max(80,Math.floor(height-top-16))+'px');
+ }
+ function schedule(){if(!pending){pending=true;requestAnimationFrame(fit);}}
+ window.addEventListener('resize',schedule);
+ window.addEventListener('scroll',schedule,{passive:true});
+ window.addEventListener('load',schedule);
+ if(window.visualViewport)window.visualViewport.addEventListener('resize',schedule);
+ nav.addEventListener('toggle',schedule,true);
+ if(window.ResizeObserver){new ResizeObserver(schedule).observe(document.querySelector('#hy-course-guide .hy-hero'));}
+ fit();
+})();
+</script><style id="hy-download-manual-style">
+#hy-course-guide #hy-download-manual { position:absolute; right:22px; bottom:42px; min-height:34px; padding:6px 12px; border:1px solid rgba(255,255,255,.6); border-radius:8px; background:rgba(255,255,255,.1); color:#fff; font-size:12px; font-weight:700; text-decoration:none; line-height:1.5; }
+#hy-course-guide #hy-download-manual:hover { background:rgba(255,255,255,.22); }
+#hy-course-guide #hy-download-manual:focus-visible { outline:2px solid #fff; outline-offset:3px; }
+#hy-course-guide > .hy-hero .hy-hero-content-panel { padding-bottom:86px; }
+@media(max-width:600px) { #hy-course-guide #hy-download-manual { right:16px; bottom:39px; width:auto; font-size:11px; } }
+</style><script id="hy-download-manual-link">
+(function () {
+ var link=document.getElementById('hy-download-manual');
+ link.href='#';
+ link.addEventListener('click',async function(event){
+  event.preventDefault();
+  var filename='수업관리 및 수강신청 업무 메뉴얼.html';
+  var html;
+  if(location.protocol==='http:' || location.protocol==='https:') {
+   try {
+    var source=new URL(location.href);source.hash='';
+    var response=await fetch(source.href,{cache:'no-cache'});
+    if(!response.ok)throw new Error('Download failed');
+    html=await response.text();
+   } catch(error) { html=null; }
+  }
+  if(!html) {
+   var clone=document.documentElement.cloneNode(true);
+   clone.querySelectorAll('.hy-menu-grid details').forEach(function(group){group.removeAttribute('open');});
+   clone.querySelectorAll('.hy-menu-grid a[aria-current]').forEach(function(a){a.removeAttribute('aria-current');});
+   var menu=clone.querySelector('.hy-menu-grid');if(menu)menu.removeAttribute('hidden');
+   var search=clone.querySelector('#manual-search');if(search)search.setAttribute('value','');
+   var results=clone.querySelector('#manual-search-results');if(results){results.replaceChildren();results.hidden=true;}
+   var status=clone.querySelector('#manual-search-status');if(status)status.textContent='';
+   clone.querySelectorAll('main.hy-content > .hy-section').forEach(function(section){section.hidden=section.id!=='workflow';});
+   var dialog=clone.querySelector('#system-capture-dialog');if(dialog){dialog.removeAttribute('open');var img=dialog.querySelector('img');if(img)img.removeAttribute('src');}
+   var nav=clone.querySelector('.hy-nav');if(nav)nav.style.removeProperty('--hy-nav-available-height');
+   var download=clone.querySelector('#hy-download-manual');if(download)download.setAttribute('href','index.html');
+   html='<!doctype html>\n'+clone.outerHTML;
+  }
+  var blob=new Blob([html],{type:'text/html;charset=utf-8'});
+  var url=URL.createObjectURL(blob);
+  var anchor=document.createElement('a');anchor.href=url;anchor.download=filename;
+  document.body.appendChild(anchor);anchor.click();anchor.remove();
+  setTimeout(function(){URL.revokeObjectURL(url);},60000);
+ });
+})();
+</script></body>
 </html>
